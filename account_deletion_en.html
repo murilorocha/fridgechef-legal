@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FridgeChef — Delete your account</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.55; color: #1a1a1a; }
+    h1 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+    h2 { font-size: 1.1rem; margin-top: 1.75rem; }
+    .muted { color: #555; font-size: 0.95rem; }
+    ul { padding-left: 1.2rem; }
+    a { color: #2d5a27; }
+  </style>
+</head>
+<body>
+  <h1>FridgeChef — Account deletion</h1>
+  <p class="muted">FridgeChef (“we”) explains how to delete your account and what happens to your data.</p>
+
+  <h2>How to request account deletion</h2>
+  <ol>
+    <li>Open the <strong>FridgeChef</strong> app on your device.</li>
+    <li>Sign in with the same method you used to create your account (email and password, or Google).</li>
+    <li>Go to <strong>Settings</strong> (from the main screen menu).</li>
+    <li>Tap <strong>Delete account</strong>, read the warning, and confirm.</li>
+    <li>If the app asks you to sign in again, complete that step — it protects your account from unauthorized deletion.</li>
+  </ol>
+  <p>If you already removed the app or cannot sign in, email <strong>REPLACE_WITH_SUPPORT_EMAIL</strong> from the email address on your account. Include “Account deletion” and your sign-in email in the subject. We will verify ownership and process the request.</p>
+
+  <h2>What we delete</h2>
+  <ul>
+    <li>Your profile in our backend (Firebase user ID, email, display name, subscription tier snapshot).</li>
+    <li>All <strong>saved recipes</strong> stored for your account on our servers.</li>
+    <li>Usage counters and in-app analytics events we store linked to your user ID.</li>
+    <li>Your <strong>Firebase Authentication</strong> account (after you confirm deletion in the app, or after we process an email request).</li>
+  </ul>
+
+  <h2>What may be kept (and why)</h2>
+  <ul>
+    <li><strong>Billing records:</strong> Google Play and our subscription provider (RevenueCat) may retain purchase records as required for taxes, fraud prevention, and legal obligations. Those systems are operated by Google and RevenueCat under their policies.</li>
+    <li><strong>Aggregated or de-identified data</strong> that cannot reasonably be linked back to you.</li>
+  </ul>
+
+  <h2>Retention</h2>
+  <p>Server-side data tied to your account is removed when deletion completes successfully. Backup systems may retain encrypted copies for a limited period (typically up to <strong>90 days</strong>) before automatic purge; adjust this sentence if your infrastructure differs.</p>
+  <p>Data stored only on your device (for example offline recipe cache) is removed when you uninstall the app or clear app storage.</p>
+
+  <h2>Contact</h2>
+  <p>Questions: <strong>REPLACE_WITH_SUPPORT_EMAIL</strong></p>
+  <p><a href="privacy_policy_en.html">Privacy policy</a></p>
+</body>
+</html>
